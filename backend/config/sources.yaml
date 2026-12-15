@@ -1,0 +1,17 @@
+# ---------------------------------------------------------------------------
+# Data sources — every file is read from backend/data/raw/ (nothing is downloaded).
+# Files are published by Tafra (https://tafra.ma/donnees/), licence CC BY 4.0.
+#
+# A file is recognised by its name. Any other file in data/raw/ is listed as
+# "ignored" in the quality report (e.g. the SMIIG communes transparency index,
+# which is not about legislative elections).
+# ---------------------------------------------------------------------------
+attribution: "Données : TAFRA (tafra.ma), licence CC BY 4.0"
+
+# Legislative election results: one workbook per election, with the sheets
+# "donnees"/"données" (one row per constituency × list type, one column per party),
+# "dictionnaire" (definition of every column) and "notes" (source, version).
+election_files: "parlement-elections-*.xlsx"
+
+# Composition of the governments (one row per minister and government).
+government_files: "gouvernement-*.xlsx"

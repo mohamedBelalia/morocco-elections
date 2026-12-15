@@ -1,0 +1,24 @@
+# Secrets: never commit (contains OPENAI_API_KEY)
+.env
+.env.local
+backend/.env
+frontend/.env.local
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+backend/data/interim/*.csv
+backend/data/raw/*.csv
+# backend/data/raw/*.xlsx is committed on purpose: the pipeline needs it (Tafra data, CC BY 4.0)
+
+# Node
+frontend/node_modules/
+frontend/.next/
+frontend/tsconfig.tsbuildinfo
+
+# Archives and OS files
+*.zip
+.DS_Store
+Thumbs.db

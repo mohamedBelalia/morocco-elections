@@ -1,0 +1,31 @@
+# ---------------------------------------------------------------------------
+# Column mapping for Tafra "parlement-elections" workbooks.
+#
+# Every column of the data sheet is described in the workbook's own
+# "dictionnaire" sheet. The pipeline uses it as the source of truth:
+#   * a column whose definition starts with `party_definition_prefix`
+#     holds the votes of one party  (the column name is the party code);
+#   * the columns below are renamed to canonical names;
+#   * every other column (ids, elected-member profile "rep*") is ignored and
+#     listed in the quality report.
+# ---------------------------------------------------------------------------
+party_definition_prefix: "Nombre de voix obtenu par"
+
+columns:
+  idCirconscription: circ_id
+  idRegion: region_id
+  region: region
+  prefProv: province
+  circonscription: circonscription
+  typeListe: list_type
+  nSieges: seats_total          # seats TO FILL in the constituency (not seats won by a party)
+  nInscrits: registered         # registered voters — published for 2011 only
+  txParticipation: turnout      # fraction between 0 and 1
+  pctNuls: null_rate            # share of blank / spoilt ballots (2011 only)
+  invalide: null_rate           # same field, renamed in 2021+ (empty or 0 when not published)
+
+# Raw list types -> canonical list types
+list_types:
+  locale: local
+  nationale: national
+  regionale: regional

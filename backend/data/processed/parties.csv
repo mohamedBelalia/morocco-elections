@@ -1,0 +1,36 @@
+code,name_fr,name_ar,color,color_dark,known,raw_codes,years,local_votes_total
+PAM,Parti Authenticité et Modernité,حزب الأصالة والمعاصرة,#f47230,#e76624,True,PAM,"2011,2016,2021,2026",4173733.0
+RNI,Rassemblement National des Indépendants,التجمع الوطني للأحرار,#257de0,#338ced,True,RNI,"2011,2016,2021,2026",3914094.0
+PJD,Parti de la Justice et du Développement,حزب العدالة والتنمية,#ec4647,#eb6263,True,PJD,"2011,2016,2021,2026",3671361.0
+PI,Parti de l'Istiqlal,حزب الاستقلال,#00b894,#00a888,True,PI,"2011,2016,2021,2026",3214092.0
+USFP,Union Socialiste des Forces Populaires,الاتحاد الاشتراكي للقوات الشعبية,#f2a600,#d28e05,True,USFP,"2011,2016,2021,2026",1701764.0
+MP,Mouvement Populaire,الحركة الشعبية,#ee7fac,#e24d8b,True,MP,"2011,2016,2021,2026",1654017.0
+UC,Union Constitutionnelle,الاتحاد الدستوري,#6a4ce2,#9887ef,True,UC,"2011,2016,2021,2026",1187750.0
+PPS,Parti du Progrès et du Socialisme,حزب التقدم والاشتراكية,#008a17,#0aac23,True,PPS,"2011,2016,2021,2026",1183580.0
+MDS,Mouvement Démocratique et Social,الحركة الديمقراطية الاجتماعية,#9c9c9c,#9c9c9c,False,MDS,"2011,2016,2021,2026",452668.0
+FFD,Front des Forces Démocratiques,جبهة القوى الديمقراطية,#9c9c9c,#9c9c9c,False,FFD,"2011,2016,2021,2026",303312.0
+FGD,Fédération de la Gauche Démocratique,فيدرالية اليسار الديمقراطي,#9c9c9c,#9c9c9c,False,"FGD,AFG","2016,2021",222923.0
+PEDD,Parti de l'Environnement et du Développement Durable,,#9c9c9c,#9c9c9c,False,PEDD,"2011,2016,2021,2026",183282.0
+AG,Alliance de la gauche,,#9c9c9c,#9c9c9c,False,AG,2026,134379.0
+AHD,Parti Al Ahd Addimoqrati,,#9c9c9c,#9c9c9c,False,AHD,"2011,2016,2021",132351.0
+PT,Parti Travailliste,,#9c9c9c,#9c9c9c,False,PT,"2011,2016",110309.0
+PML,Parti Marocain Libéral,,#9c9c9c,#9c9c9c,False,"PML,PML1","2011,2021,2026",80019.0
+NEO,Parti des Néo-Démocrates,,#9c9c9c,#9c9c9c,False,NEO,"2016,2021,2026",78180.0
+PDN,Parti Démocrate National,,#9c9c9c,#9c9c9c,False,PDN,"2011,2016,2021,2026",76131.0
+PSU,Parti Socialiste Unifié,الحزب الاشتراكي الموحد,#9c9c9c,#9c9c9c,False,PSU,2021,60313.0
+PUD,Parti Unité et Démocratie,,#9c9c9c,#9c9c9c,False,PUD,"2016,2021,2026",57812.0
+PCS,Parti du Centre Social,,#9c9c9c,#9c9c9c,False,PCS,"2011,2016,2021,2026",49116.0
+PGV,Parti de la Gauche Verte,,#9c9c9c,#9c9c9c,False,PGV,"2011,2016",47240.0
+PS,Parti Socialiste,,#9c9c9c,#9c9c9c,False,PS,2011,44274.0
+PE2,Parti de l'Equité,,#9c9c9c,#9c9c9c,False,PE2,"2021,2026",37909.0
+PE,Parti de l'Espoir,,#9c9c9c,#9c9c9c,False,PE,"2016,2021,2026",32276.0
+PRD,Parti de la Réforme et du Développement,,#9c9c9c,#9c9c9c,False,PRD,"2016,2021,2026",28921.0
+PDI,Parti Démocratique de l'Indépendance,,#9c9c9c,#9c9c9c,False,PDI,"2016,2021,2026",27772.0
+UMD,Union Marocaine pour la démocratie,,#9c9c9c,#9c9c9c,False,UMD,"2016,2021,2026",26115.0
+PLJS,Parti de la Liberté et de la Justice Sociale,,#9c9c9c,#9c9c9c,False,PLJS,"2016,2021,2026",25402.0
+PA,Parti de l'Action,,#9c9c9c,#9c9c9c,False,PA,"2011,2021,2026",24497.0
+PAN,Parti Annahda,,#9c9c9c,#9c9c9c,False,PAN,"2016,2021,2026",22165.0
+PVM,Parti des Verts Marocains,,#9c9c9c,#9c9c9c,False,PVM,"2021,2026",22149.0
+SAP,Sans appartenance politique,بدون انتماء سياسي,#9c9c9c,#9c9c9c,False,"SAP,IND","2016,2026",10830.0
+PSD,Parti de la Société Démocratique,,#9c9c9c,#9c9c9c,False,PSD,"2016,2021,2026",10475.0
+PRV,Parti de la Renaissance et de la Vertu,,#9c9c9c,#9c9c9c,False,PRV,"2016,2021",8181.0

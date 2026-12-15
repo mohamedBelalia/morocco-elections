@@ -1,0 +1,32 @@
+{
+  "raw_dir": "data\\raw",
+  "files": [
+    "parlement-elections-2011-1-0.xlsx",
+    "parlement-elections-2016-1-1.xlsx",
+    "parlement-elections-2021-1-0.xlsx",
+    "parlement-elections-2026-provisional-0-1.xlsx",
+    "gouvernement-tafra-1-0-1.xlsx"
+  ],
+  "years": [
+    2011,
+    2016,
+    2021,
+    2026
+  ],
+  "generated_at": "2026-12-14T16:00:24+00:00",
+  "tables": {
+    "results": 8851,
+    "constituencies": 484,
+    "parties": 35,
+    "national_results": 105,
+    "national_summary": 4,
+    "constituency_summary": 368,
+    "region_results": 1127,
+    "region_summary": 48,
+    "volatility": 3,
+    "transitions": 72,
+    "governments": 11,
+    "government_parties": 66
+  },
+  "attribution": "Données : TAFRA (tafra.ma), licence CC BY 4.0"
+}

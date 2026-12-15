@@ -1,0 +1,39 @@
+# ---------------------------------------------------------------------------
+# Seat-allocation rules, per election.
+#
+# The Tafra files publish the VOTES of every list and the number of seats TO FILL,
+# but not the seats won by each party. The pipeline therefore ESTIMATES the seats
+# by applying the legal rule of each election (proportional representation,
+# largest remainder):
+#
+#   quota      = base / seats_to_fill
+#                base = "valid"      -> valid votes of the lists above the threshold
+#                       "registered" -> registered voters (2021 reform, loi organique 04-21)
+#   1. lists below `threshold` (share of valid votes) are excluded
+#   2. each list gets floor(votes / quota) seats
+#   3. remaining seats go to the largest remainders
+#
+# When registered voters are not published (2016+), they are estimated as
+# valid votes / turnout (a lower bound: blank and spoilt ballots are unknown).
+# Seats shown in the dashboard are therefore labelled "estimés".
+# ---------------------------------------------------------------------------
+elections:
+  2011:
+    local:    {quota: valid, threshold: 0.06}
+    # the 2011 national list (90 seats) is not part of the Tafra file
+  2016:
+    local:    {quota: valid, threshold: 0.03}
+    national: {quota: valid, threshold: 0.03, seats: 90}   # one national constituency
+  2021:
+    local:    {quota: registered, threshold: 0}
+    regional: {quota: registered, threshold: 0}
+  2026:
+    # Provisional file. ASSUMPTION: the 2021 rules still apply — change here if needed.
+    assumption: "Règles de 2021 supposées inchangées (fichier provisoire)"
+    local:    {quota: registered, threshold: 0}
+    regional: {quota: registered, threshold: 0}
+
+# Choices offered by the seat simulator in the dashboard
+simulator:
+  quotas: [valid, registered]
+  thresholds: [0, 0.03, 0.06, 0.1]

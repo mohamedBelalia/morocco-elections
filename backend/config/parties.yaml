@@ -1,0 +1,81 @@
+# ---------------------------------------------------------------------------
+# Party dictionary.
+#
+# The party code is the column name of the Tafra file (RNI, PJD, …) and the
+# full French name is read from the workbook's "dictionnaire" sheet, so a
+# party that is missing here is still handled (drawn in grey).
+#
+# Use this file to:
+#   * merge raw codes that designate the same organisation across elections
+#     (`codes`: the raw codes folded into this canonical code);
+#   * give an Arabic name and a colour.
+#
+# `color` follows the entity, never its rank (colour-blind-safe categorical
+# palette, slots 1-8). Every party without a slot is drawn grey.
+# ---------------------------------------------------------------------------
+parties:
+  RNI:
+    name_fr: Rassemblement National des Indépendants
+    name_ar: التجمع الوطني للأحرار
+    color: "#257de0"
+    color_dark: "#338ced"
+  PAM:
+    name_fr: Parti Authenticité et Modernité
+    name_ar: حزب الأصالة والمعاصرة
+    color: "#f47230"
+    color_dark: "#e76624"
+  PI:
+    name_fr: Parti de l'Istiqlal
+    name_ar: حزب الاستقلال
+    color: "#00b894"
+    color_dark: "#00a888"
+  USFP:
+    name_fr: Union Socialiste des Forces Populaires
+    name_ar: الاتحاد الاشتراكي للقوات الشعبية
+    color: "#f2a600"
+    color_dark: "#d28e05"
+  MP:
+    name_fr: Mouvement Populaire
+    name_ar: الحركة الشعبية
+    color: "#ee7fac"
+    color_dark: "#e24d8b"
+  PPS:
+    name_fr: Parti du Progrès et du Socialisme
+    name_ar: حزب التقدم والاشتراكية
+    color: "#008a17"
+    color_dark: "#0aac23"
+  UC:
+    name_fr: Union Constitutionnelle
+    name_ar: الاتحاد الدستوري
+    color: "#6a4ce2"
+    color_dark: "#9887ef"
+  PJD:
+    name_fr: Parti de la Justice et du Développement
+    name_ar: حزب العدالة والتنمية
+    color: "#ec4647"
+    color_dark: "#eb6263"
+  MDS:
+    name_fr: Mouvement Démocratique et Social
+    name_ar: الحركة الديمقراطية الاجتماعية
+  FGD:
+    name_fr: Fédération de la Gauche Démocratique
+    name_ar: فيدرالية اليسار الديمقراطي
+    codes: [FGD, AFG]          # AFG = the same coalition in the 2021 / 2026 files
+  PSU:
+    name_fr: Parti Socialiste Unifié
+    name_ar: الحزب الاشتراكي الموحد
+  FFD:
+    name_fr: Front des Forces Démocratiques
+    name_ar: جبهة القوى الديمقراطية
+  PDN:
+    name_fr: Parti Démocrate National    # spelled "Nationa" in the Tafra dictionary
+  PML:
+    name_fr: Parti Marocain Libéral
+    codes: [PML, PML1]         # renamed PML1 ("Hur") in 2021
+  SAP:
+    name_fr: Sans appartenance politique
+    name_ar: بدون انتماء سياسي
+    codes: [SAP, IND]          # independent candidacies (2016: SAP, 2026: IND)
+
+other_color: "#9c9c9c"
+other_label: Autres

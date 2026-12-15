@@ -1,0 +1,567 @@
+{
+  "transform": {
+    "files": [
+      {
+        "file": "parlement-elections-2011-1-0.xlsx",
+        "year": 2011,
+        "sheet": "données",
+        "rows": 92,
+        "list_types": {
+          "locale": 92
+        },
+        "mapped_columns": {
+          "idRegion": "region_id",
+          "idCirconscription": "circ_id",
+          "region": "region",
+          "prefProv": "province",
+          "circonscription": "circonscription",
+          "typeListe": "list_type",
+          "nSieges": "seats_total",
+          "nInscrits": "registered",
+          "txParticipation": "turnout",
+          "pctNuls": "null_rate"
+        },
+        "party_columns": [
+          "AHD",
+          "FFD",
+          "MDS",
+          "MP",
+          "PA",
+          "PAM",
+          "PCS",
+          "PDN",
+          "PEDD",
+          "PGV",
+          "PI",
+          "PJD",
+          "PML",
+          "PPS",
+          "PS",
+          "PT",
+          "RNI",
+          "UC",
+          "USFP"
+        ],
+        "ignored_columns": [
+          "idWilaya",
+          "idPrefProv",
+          "idSousPref",
+          "wilaya",
+          "sousPref"
+        ],
+        "notes": [
+          "Source",
+          "Ce jeu de données a été collecté par l'association Tafra. Gracieusement partagé par Olivier Deau (Ecole de Gouvernance et d'Economie, Rabat) et David Goeury (Sorbonne Universités, Paris)",
+          "Licence",
+          "Ce jeu de données est mis à votre disposition sous la licence CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/deed.fr). Vous êtes libre de l'utiliser à votre guise, mais vous devez faire référence à l'auteur en utilisant la citation ci-dessous.",
+          "Citation",
+          "\"Résultats des élections législatives marocaines de 2011, listes locales. \" Association Tafra. Rabat. 2019",
+          "Version",
+          "Version 1.0.0, Novembre 2019: version initiale"
+        ]
+      },
+      {
+        "file": "parlement-elections-2016-1-1.xlsx",
+        "year": 2016,
+        "sheet": "données",
+        "rows": 184,
+        "list_types": {
+          "locale": 92,
+          "nationale": 92
+        },
+        "mapped_columns": {
+          "idRegion": "region_id",
+          "idCirconscription": "circ_id",
+          "region": "region",
+          "prefProv": "province",
+          "circonscription": "circonscription",
+          "typeListe": "list_type",
+          "nSieges": "seats_total",
+          "nInscrits": "registered",
+          "txParticipation": "turnout",
+          "pctNuls": "null_rate"
+        },
+        "party_columns": [
+          "AHD",
+          "FFD",
+          "FGD",
+          "MDS",
+          "MP",
+          "NEO",
+          "PAM",
+          "PAN",
+          "PCS",
+          "PDI",
+          "PDN",
+          "PE",
+          "PEDD",
+          "PGV",
+          "PI",
+          "PJD",
+          "PLJS",
+          "PPS",
+          "PRD",
+          "PRV",
+          "PSD",
+          "PT",
+          "PUD",
+          "RNI",
+          "SAP",
+          "UC",
+          "UMD",
+          "USFP"
+        ],
+        "ignored_columns": [
+          "idWilaya",
+          "idPrefProv",
+          "idSousPref",
+          "wilaya",
+          "sousPref"
+        ],
+        "notes": [
+          "Source",
+          "Ce jeu de données a été collecté par l'association Tafra. Les résultats des listes locales ont été copiés de http://www.elections.ma. Les résultats des listes nationales ont été gracieusement communiqués par la Fédération de la Gauche Démocratique. Les sources ne reportent pas le taux de votes nuls ou le nombre d'inscrits.",
+          "Licence",
+          "Ce jeu de données est mis à votre disposition sous la licence CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/deed.fr). Vous êtes libre de l'utiliser à votre guise, mais vous devez faire référence à l'auteur en utilisant la citation ci-dessous.",
+          "Citation",
+          "\"Résultats des élections législatives marocaines de 2016, listes locales et nationales\" Association Tafra. Rabat. 2019",
+          "Version",
+          "Version 1.1.0, Novembre 2019: correction de la source",
+          "Version 1.0.0, Octobre 2019: version initiale"
+        ]
+      },
+      {
+        "file": "parlement-elections-2021-1-0.xlsx",
+        "year": 2021,
+        "sheet": "donnees",
+        "rows": 104,
+        "list_types": {
+          "locale": 92,
+          "regionale": 12
+        },
+        "mapped_columns": {
+          "idRegion": "region_id",
+          "idCirconscription": "circ_id",
+          "region": "region",
+          "prefProv": "province",
+          "circonscription": "circonscription",
+          "typeListe": "list_type",
+          "nSieges": "seats_total",
+          "nInscrits": "registered",
+          "txParticipation": "turnout",
+          "invalide": "null_rate"
+        },
+        "party_columns": [
+          "AFG",
+          "AHD",
+          "FFD",
+          "MDS",
+          "MP",
+          "NEO",
+          "PA",
+          "PAM",
+          "PAN",
+          "PCS",
+          "PDI",
+          "PDN",
+          "PE",
+          "PE2",
+          "PEDD",
+          "PI",
+          "PJD",
+          "PLJS",
+          "PML1",
+          "PPS",
+          "PRD",
+          "PRV",
+          "PSD",
+          "PSU",
+          "PUD",
+          "PVM",
+          "RNI",
+          "UC",
+          "UMD",
+          "USFP"
+        ],
+        "ignored_columns": [
+          "idWilaya",
+          "idPrefProv",
+          "idSousPref",
+          "wilaya",
+          "sousPref",
+          "repPctFemmes",
+          "repAge34",
+          "repAge3544",
+          "repAge4554",
+          "repAge55",
+          "repEduSans",
+          "repEdu1aire",
+          "repEdu2aire",
+          "repEduSup"
+        ],
+        "notes": [
+          "Source",
+          "Ce jeu de données a été collecté par l'association Tafra. Les résultats ont été copiés de http://www.elections.ma. Les sources ne reportent pas le taux de votes nuls ou le nombre d'inscrits.",
+          "Licence",
+          "Ce jeu de données est mis à votre disposition sous la licence CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/deed.fr). Vous êtes libre de l'utiliser à votre guise, mais vous devez faire référence à l'auteur en utilisant la citation ci-dessous.",
+          "Citation",
+          "\"Résultats des élections législatives marocaines de 2021, listes locales et régionales\" Association Tafra. Rabat. 2022",
+          "Version",
+          "Version 1.0.0, Février 2022: version initiale"
+        ]
+      },
+      {
+        "file": "parlement-elections-2026-provisional-0-1.xlsx",
+        "year": 2026,
+        "sheet": "donnees",
+        "rows": 104,
+        "list_types": {
+          "locale": 92,
+          "regionale": 12
+        },
+        "mapped_columns": {
+          "idRegion": "region_id",
+          "idCirconscription": "circ_id",
+          "region": "region",
+          "prefProv": "province",
+          "circonscription": "circonscription",
+          "typeListe": "list_type",
+          "nSieges": "seats_total",
+          "nInscrits": "registered",
+          "txParticipation": "turnout",
+          "invalide": "null_rate"
+        },
+        "party_columns": [
+          "AFG",
+          "AG",
+          "AHD",
+          "FFD",
+          "IND",
+          "MDS",
+          "MP",
+          "NEO",
+          "PA",
+          "PAM",
+          "PAN",
+          "PCS",
+          "PDI",
+          "PDN",
+          "PE",
+          "PE2",
+          "PEDD",
+          "PI",
+          "PJD",
+          "PLJS",
+          "PML1",
+          "PPS",
+          "PRD",
+          "PRV",
+          "PSD",
+          "PSU",
+          "PUD",
+          "PVM",
+          "RNI",
+          "UC",
+          "UMD",
+          "USFP"
+        ],
+        "ignored_columns": [
+          "idWilaya",
+          "idPrefProv",
+          "idSousPref",
+          "wilaya",
+          "sousPref",
+          "repPctFemmes",
+          "repAge34",
+          "repAge3544",
+          "repAge4554",
+          "repAge55",
+          "repEduSans",
+          "repEdu1aire",
+          "repEdu2aire",
+          "repEduSup"
+        ],
+        "notes": [
+          "Source",
+          "Ce jeu de données a été collecté par l'association Tafra. Les résultats ont été copiés de http://www.elections.ma. Les sources ne reportent pas le taux de votes nuls ou le nombre d'inscrits.",
+          "Licence",
+          "Ce jeu de données est mis à votre disposition sous la licence CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/deed.fr). Vous êtes libre de l'utiliser à votre guise, mais vous devez faire référence à l'auteur en utilisant la citation ci-dessous.",
+          "Citation",
+          "\"Résultats des élections législatives marocaines de 2026, listes locales et régionales\" Association Tafra. Rabat. 2026",
+          "Version",
+          "Version 0.1.1, Septembre 2026: version Préliminaire"
+        ]
+      }
+    ],
+    "dropped": {
+      "unknown_list_type": 0,
+      "no_constituency_id": 0,
+      "party_not_running": 4497
+    },
+    "merged_codes": {
+      "AFG": "FGD",
+      "PML1": "PML",
+      "IND": "SAP"
+    },
+    "regions_harmonised": 85,
+    "estimated_registered": {
+      "2011": false,
+      "2016": true,
+      "2021": true,
+      "2026": true
+    },
+    "ignored_files": [
+      {
+        "file": "dataset-smiig-communes-2024-1.1.xlsx",
+        "reason": "ni résultats législatifs ni gouvernement"
+      }
+    ]
+  },
+  "seats": [
+    {
+      "year": 2011,
+      "list_type": "local",
+      "status": "ok",
+      "seats": 305,
+      "rule": {
+        "quota": "valid",
+        "threshold": 0.06
+      }
+    },
+    {
+      "year": 2016,
+      "list_type": "local",
+      "status": "ok",
+      "seats": 305,
+      "rule": {
+        "quota": "valid",
+        "threshold": 0.03
+      }
+    },
+    {
+      "year": 2016,
+      "list_type": "national",
+      "status": "ok",
+      "seats": 90,
+      "rule": {
+        "quota": "valid",
+        "threshold": 0.03,
+        "seats": 90
+      }
+    },
+    {
+      "year": 2021,
+      "list_type": "local",
+      "status": "ok",
+      "seats": 305,
+      "rule": {
+        "quota": "registered",
+        "threshold": 0
+      }
+    },
+    {
+      "year": 2021,
+      "list_type": "regional",
+      "status": "ok",
+      "seats": 90,
+      "rule": {
+        "quota": "registered",
+        "threshold": 0
+      }
+    },
+    {
+      "year": 2026,
+      "list_type": "local",
+      "status": "ok",
+      "seats": 305,
+      "rule": {
+        "quota": "registered",
+        "threshold": 0
+      }
+    },
+    {
+      "year": 2026,
+      "list_type": "regional",
+      "status": "ok",
+      "seats": 90,
+      "rule": {
+        "quota": "registered",
+        "threshold": 0
+      }
+    }
+  ],
+  "rules": {
+    "2011": {
+      "local": {
+        "quota": "valid",
+        "threshold": 0.06
+      }
+    },
+    "2016": {
+      "local": {
+        "quota": "valid",
+        "threshold": 0.03
+      },
+      "national": {
+        "quota": "valid",
+        "threshold": 0.03,
+        "seats": 90
+      }
+    },
+    "2021": {
+      "local": {
+        "quota": "registered",
+        "threshold": 0
+      },
+      "regional": {
+        "quota": "registered",
+        "threshold": 0
+      }
+    },
+    "2026": {
+      "assumption": "Règles de 2021 supposées inchangées (fichier provisoire)",
+      "local": {
+        "quota": "registered",
+        "threshold": 0
+      },
+      "regional": {
+        "quota": "registered",
+        "threshold": 0
+      }
+    }
+  },
+  "checks": [
+    {
+      "check": "non_negative_votes",
+      "description": "Les voix sont positives ou nulles",
+      "status": "pass",
+      "violations": 0,
+      "examples": []
+    },
+    {
+      "check": "integer_votes",
+      "description": "Les voix sont des nombres entiers",
+      "status": "pass",
+      "violations": 0,
+      "examples": []
+    },
+    {
+      "check": "turnout_in_range",
+      "description": "Le taux de participation est compris entre 0 et 1",
+      "status": "pass",
+      "violations": 0,
+      "examples": []
+    },
+    {
+      "check": "has_turnout",
+      "description": "Le taux de participation est publié",
+      "status": "pass",
+      "violations": 0,
+      "examples": []
+    },
+    {
+      "check": "has_seats_to_fill",
+      "description": "Le nombre de sièges à pourvoir est publié (listes locales / régionales)",
+      "status": "pass",
+      "violations": 0,
+      "examples": []
+    },
+    {
+      "check": "null_rate_in_range",
+      "description": "Le taux de bulletins nuls est compris entre 0 et 1",
+      "status": "pass",
+      "violations": 0,
+      "examples": []
+    },
+    {
+      "check": "seats_consistent",
+      "description": "Les sièges estimés égalent les sièges à pourvoir",
+      "status": "pass",
+      "violations": 0,
+      "examples": []
+    },
+    {
+      "check": "national_seats_consistent",
+      "description": "Les sièges de la liste nationale égalent ceux prévus par la règle",
+      "status": "pass",
+      "violations": 0,
+      "examples": []
+    },
+    {
+      "check": "stable_constituencies",
+      "description": "Les mêmes circonscriptions locales existent à chaque scrutin",
+      "status": "pass",
+      "violations": 0,
+      "examples": []
+    },
+    {
+      "check": "has_region",
+      "description": "Chaque circonscription a une région",
+      "status": "pass",
+      "violations": 0,
+      "examples": []
+    },
+    {
+      "check": "unique_party_rows",
+      "description": "Une seule ligne par année × liste × circonscription × parti",
+      "status": "pass",
+      "violations": 0,
+      "examples": []
+    },
+    {
+      "check": "parties_in_dictionary",
+      "description": "Partis décrits dans config/parties.yaml (sinon : nom lu dans le dictionnaire Tafra, couleur grise)",
+      "status": "info",
+      "violations": 20,
+      "examples": [
+        {
+          "party": "PS",
+          "year": 2011
+        },
+        {
+          "party": "PT",
+          "year": 2011
+        },
+        {
+          "party": "AHD",
+          "year": 2011
+        },
+        {
+          "party": "PEDD",
+          "year": 2011
+        },
+        {
+          "party": "PGV",
+          "year": 2011
+        }
+      ]
+    },
+    {
+      "check": "registered_published",
+      "description": "Le nombre d'inscrits est publié (sinon estimé : exprimés / participation)",
+      "status": "info",
+      "violations": 3,
+      "examples": [
+        {
+          "year": 2016
+        },
+        {
+          "year": 2021
+        },
+        {
+          "year": 2026
+        }
+      ]
+    }
+  ],
+  "years": [
+    2011,
+    2016,
+    2021,
+    2026
+  ],
+  "rows": {
+    "results": 8851,
+    "constituencies": 484
+  }
+}
