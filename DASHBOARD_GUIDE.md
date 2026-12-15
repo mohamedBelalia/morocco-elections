@@ -20,10 +20,7 @@ préalable n'est nécessaire : la partie 1 donne les bases et la partie 2 expliq
    - [Circonscriptions](#44-circonscriptions)
    - [Partis](#45-partis)
    - [Statistiques](#46-statistiques)
-   - [Simulateur de sièges](#47-simulateur-de-sièges)
-   - [Gouvernements](#48-gouvernements)
-   - [Pipeline & qualité](#49-pipeline--qualité)
-   - [Assistant](#410-assistant)
+   - [Assistant](#47-assistant)
 5. [Limites : ce que le tableau de bord ne peut pas dire](#5-limites--ce-que-le-tableau-de-bord-ne-peut-pas-dire)
 
 ---
@@ -119,13 +116,13 @@ Les petits partis sont affichés en gris.
 
 - **Menu de gauche :** passe d'une page à l'autre.
 - **Boutons d'année** (en haut à droite : *2011 · 2016 · 2021 · 2026*) : choisissent l'élection à étudier. Les pages
-  qui couvrent toute la période (*Évolution*, *Gouvernements*, *Pipeline*) n'en ont pas besoin.
+  qui couvrent toute la période (*Évolution*, *Assistant*) n'en ont pas besoin.
 - **Survolez une barre, un point ou une ligne** pour afficher une petite fenêtre avec les chiffres exacts.
 - **Cliquez** sur un parti, une région ou une circonscription pour ouvrir son détail. L'adresse de la page change :
   vous pouvez copier le lien pour partager exactement ce que vous regardez.
 - **Boutons gris alignés** (par exemple *Chambre / Listes locales*) : changent ce qu'affiche un graphique.
 - **Page *Assistant*** (dans le menu, ou bouton bleu *Une question ?* en bas à droite de chaque page) : posez vos
-  questions par écrit, dans votre langue (voir la partie 4.10).
+  questions par écrit, dans votre langue (voir la partie 4.7).
 
 ---
 
@@ -311,70 +308,7 @@ nombre est élevé). C'est la donnée de départ du test du khi-deux ci-dessous.
 
 ---
 
-### 4.7 Simulateur de sièges
-
-Cette page répond à la question « et si les règles de vote avaient été différentes ? ». Les règles de vote changent le
-vainqueur, même avec exactement les mêmes voix, et cette page permet de le vérifier.
-
-- **Choisir une règle :**
-  - *Quotient* : prix d'un siège calculé sur les voix valables (*exprimés*) ou sur les inscrits (*inscrits*).
-  - *Seuil* : score minimum pour obtenir un siège (0 %, 3 %, 6 %, 10 %).
-- **Chiffres clés :**
-  - *Partis représentés* : combien de partis obtiennent au moins un siège.
-  - *NEP en sièges* : fragmentation du Parlement.
-  - *Indice de Gallagher* : écart entre voix et sièges.
-  - *Circonscriptions modifiées* : circonscriptions où au moins un siège change de mains.
-- **Sièges locaux : règle légale vs simulation :** pour chaque parti, les sièges avec la règle réelle (légale) à côté des
-  sièges avec votre règle.
-- **Gagnants et perdants :** les partis qui gagnent ou perdent des sièges avec votre règle.
-
-> **À retenir :** un **seuil élevé** et un **quotient sur les exprimés** aident les grands partis et éliminent les
-> petits. Le **quotient sur les inscrits** (sans seuil, utilisé depuis 2021) fait l'inverse : un siège devient si
-> « cher » que presque aucune liste n'atteint un quotient complet. La plupart des sièges sont alors attribués aux plus
-> forts restes, ce qui les répartit sur davantage de partis.
-
----
-
-### 4.8 Gouvernements
-
-Cette page relie les résultats électoraux à ceux qui ont réellement gouverné.
-
-- **Gouvernements successifs 2012 → aujourd'hui :** une frise. Chaque bande est un gouvernement, découpé selon les
-  partis qui l'ont formé. Cliquez sur l'un d'eux pour voir son détail.
-- **Détail d'un gouvernement :**
-  - qui l'a dirigé ;
-  - de quelle élection il est issu (*Issu des élections de*) ;
-  - les sièges de la coalition comparés à la majorité ;
-  - le nombre de ministres.
-- **Poids électoral vs poids gouvernemental :** pour chaque parti de la coalition, sa part des **sièges** de la
-  coalition (barre du haut) à côté de sa part des **ministres** (barre du bas). On voit si un parti a obtenu plus ou
-  moins de ministres que sa taille au Parlement ne le laisserait penser.
-- **Féminisation et taille des gouvernements :** nombre de ministres et nombre de femmes dans chaque gouvernement.
-
----
-
-### 4.9 Pipeline & qualité
-
-Cette page explique comment les données brutes sont devenues le tableau de bord, pour qu'on puisse faire confiance aux
-chiffres (ou les discuter). Elle est utile pour la partie méthodologie d'un rapport.
-
-- **Pipeline de données :** les étapes, des fichiers Excel bruts jusqu'aux graphiques :
-  1. lire les fichiers ;
-  2. les nettoyer ;
-  3. calculer les sièges ;
-  4. vérifier le résultat ;
-  5. calculer les indicateurs ;
-  6. tout enregistrer.
-- **Fichiers lus :** quels fichiers ont été utilisés, et pour quelle élection.
-- **Transformations :** quelles colonnes ont été reconnues et lesquelles ont été ignorées, et quels sigles de partis ont
-  été fusionnés parce que le même parti était écrit différemment selon les élections.
-- **Contrôles de cohérence :** des vérifications automatiques, par exemple « un parti ne peut pas avoir plus de voix
-  qu'il n'y a de votants ». Vert signifie que le contrôle est réussi.
-- **Télécharger les tables nettoyées :** télécharger les données nettoyées en fichiers CSV, à ouvrir dans Excel.
-
----
-
-### 4.10 Assistant
+### 4.7 Assistant
 
 Vous ne savez pas par où commencer, ou un mot vous bloque ? Posez votre question à l'assistant, comme à une personne.
 

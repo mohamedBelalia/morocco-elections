@@ -54,7 +54,7 @@ STYLE:
 - Round numbers (38.3 %, 1.04 million votes). About 120 words maximum unless more detail is requested. Bullet lists are fine.
 - When useful, end with the dashboard page to look at, translated into the answer's language. Pages: Vue d'ensemble
   (overview), Évolution 2011 → 2026 (trends), Régions, Circonscriptions (constituencies), Partis (parties),
-  Statistiques, Simulateur de sièges (seat simulator), Gouvernements (governments)."""
+  Statistiques. Government data has no page of its own: do not point to one."""
 
 
 class AssistantUnavailable(RuntimeError):
@@ -175,7 +175,7 @@ def build_documents(store: DataStore) -> list[dict]:
             f"Du {g['start']} au {g['end'] if pd.notna(g['end']) else 'aujourd’hui'}, issu des élections de {int(g['election_year'])}. "
             f"Parti du Chef du gouvernement : {g['head_party']}. {_int(g['n_ministers'])} ministres dont {_int(g['n_women'])} femmes, "
             f"{_int(g['technocrats'])} sans étiquette. Coalition : {mem}. Sièges de la coalition : {_int(g['coalition_seats'])} "
-            f"({_pct(g['coalition_seat_share'])}).", link=f"/governments?gov={int(g['gov_id'])}")
+            f"({_pct(g['coalition_seat_share'])}).")
 
     vol = store.table("volatility")
     add("trend", "Volatilité électorale (Pedersen) entre élections",
@@ -197,7 +197,7 @@ def build_documents(store: DataStore) -> list[dict]:
 
 
 PAGE_OF_KIND = {"election": "/", "region": "/regions", "trend": "/trends", "statistics": "/stats",
-                "rules": "/simulator", "party": "/parties", "constituency": "/constituencies", "government": "/governments"}
+                "party": "/parties", "constituency": "/constituencies"}
 
 
 def _label(kind: str, title: str) -> str:
@@ -209,8 +209,7 @@ def _label(kind: str, title: str) -> str:
         return title.split(" — ")[0].replace("Région ", "")
     if kind == "guide":
         return title.split(" — ", 1)[-1]
-    return {"election": "Vue d'ensemble", "trend": "Évolution", "statistics": "Statistiques",
-            "rules": "Simulateur de sièges"}.get(kind, title)
+    return {"election": "Vue d'ensemble", "trend": "Évolution", "statistics": "Statistiques"}.get(kind, title)
 
 
 def _split_markdown(md: str, max_chars: int = 2200) -> list[tuple[str, str]]:

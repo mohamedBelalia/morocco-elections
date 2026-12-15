@@ -112,7 +112,7 @@ def build(store: DataStore, year: int) -> list[dict]:
             else " — la répartition des sièges reste proche de celle des voix.")
     txt += f" Nombre effectif de partis : {_num(s['enp_votes'])} en voix, {_num(s['enp_seats'])} en sièges."
     out.append({"id": "fragmentation", "title": "Fragmentation et représentativité", "text": txt,
-                "tone": "alert" if s["gallagher"] > GALLAGHER_HIGH else "neutral", "link": "/simulator"})
+                "tone": "alert" if s["gallagher"] > GALLAGHER_HIGH else "neutral"})
 
     # 5. what the electoral rule changes (simulator)
     legal = pconfig.rule(year, "local") or {}
@@ -132,7 +132,7 @@ def build(store: DataStore, year: int) -> list[dict]:
                                 if sim['indices']['parties_with_seats_sim'] != sim['indices']['parties_with_seats'] else "")
                              + f"La répartition changerait dans {sim['constituencies_changed']} circonscriptions sur "
                              f"{sim['n_constituencies']}."),
-                    "tone": "neutral", "link": f"/simulator?quota={alt['quota']}&threshold={alt['threshold']}"})
+                    "tone": "neutral"})
 
     # 6. volatility and flips
     vol = store.table("volatility")
@@ -182,5 +182,5 @@ def build(store: DataStore, year: int) -> list[dict]:
         if len(gs) > 1:
             txt += f" La législature a connu {len(gs)} gouvernements successifs."
         out.append({"id": "government", "title": "Gouvernement issu du scrutin", "text": txt,
-                    "tone": "neutral", "link": "/governments"})
+                    "tone": "neutral"})
     return clean(out)

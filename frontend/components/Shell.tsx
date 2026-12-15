@@ -14,9 +14,6 @@ const NAV = [
   { href: "/constituencies", label: "Circonscriptions", icon: "⌖", year: true },
   { href: "/parties", label: "Partis", icon: "◆", year: true },
   { href: "/stats", label: "Statistiques", icon: "σ", year: true },
-  { href: "/simulator", label: "Simulateur de sièges", icon: "⚖", year: true },
-  { href: "/governments", label: "Gouvernements", icon: "⌂", year: false },
-  { href: "/quality", label: "Pipeline & qualité", icon: "✓", year: false },
 ];
 
 export default function Shell({ children }: { children: React.ReactNode }) {

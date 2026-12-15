@@ -59,9 +59,6 @@ Ce projet :
 | **Circonscriptions** | 92 circonscriptions filtrables (région, parti, bascules), élus estimés, historique de chacune |
 | **Partis** | trajectoire voix + sièges, bastions, circonscriptions gagnées / perdues, participation aux gouvernements |
 | **Statistiques** | statistique descriptive : résumé (moyenne, écart-type, quartiles, CV, asymétrie, aplatissement), histogrammes, boîtes à moustaches, tableau de contingence région × vainqueur |
-| **Simulateur de sièges** | autre quotient (exprimés / inscrits), autre seuil : qui gagne, qui perd ? |
-| **Gouvernements** | frise des gouvernements, poids électoral vs poids ministériel, féminisation |
-| **Pipeline & qualité** | fichiers lus, colonnes reconnues, contrôles de cohérence, export CSV |
 
 <table>
   <tr>
@@ -71,10 +68,6 @@ Ce projet :
   <tr>
     <td><img src="docs/screenshots/regions.png" alt="Régions"><br><sub><b>Régions</b> : carte de chaleur parti × région</sub></td>
     <td><img src="docs/screenshots/stats.png" alt="Statistiques"><br><sub><b>Statistiques</b> descriptives</sub></td>
-  </tr>
-  <tr>
-    <td><img src="docs/screenshots/simulator.png" alt="Simulateur"><br><sub><b>Simulateur</b> de sièges</sub></td>
-    <td><img src="docs/screenshots/quality.png" alt="Pipeline et qualité"><br><sub><b>Pipeline & qualité</b> des données</sub></td>
   </tr>
 </table>
 
@@ -266,6 +259,9 @@ Pour l'activer, mettez votre clé dans `OPENAI_API_KEY` (`backend/.env`) et red�
 répond `503` et le reste du site fonctionne normalement.
 
 ## 9. API
+
+L'API expose aussi des données qui n'ont pas de page dans le tableau de bord (gouvernements, simulateur de sièges,
+rapport qualité du pipeline) : elles restent utilisables directement et par l'assistant.
 
 | Endpoint | Rôle |
 |---|---|

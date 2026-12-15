@@ -123,7 +123,7 @@ function Parties() {
                     <tbody>
                       {data.governments.map((g) => (
                         <tr key={g.gov_id}>
-                          <td><Link href={`/governments?gov=${g.gov_id}`}><b>{g.name}</b></Link></td>
+                          <td><b>{g.name}</b></td>
                           <td className="muted">{g.start} → {g.end ?? "en cours"}</td>
                           <td><PartyChip code={g.head_party} /></td>
                           <td className="num">{g.ministers}</td>
